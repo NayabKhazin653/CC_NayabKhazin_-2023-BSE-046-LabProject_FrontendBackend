@@ -1,3 +1,9 @@
+---
+- name: restart nginx
+  service:
+    name: nginx
+    state: restarted
+
 - name: Restart Nginx
   service:
     name: nginx
